@@ -1,0 +1,43 @@
+# Archivos del sistema
+desktop.ini
+Thumbs.db
+
+# Entornos
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+.notebooks/
+
+# Datos
+datos/
+*.csv
+*.xlsx
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.duckdb
+
+# Excepciones necesarias para despliegue de API en Render
+!07_despliegue/demo_03_riesgos.csv
+!07_despliegue/api/data/demo_03_riesgos.csv
+
+# Entregables
+entregables/
+reports/
+
+# Archivos de log
+*.log
+
+# Configuración de IDE
+.vscode/
+.idea/
+.stubs/
+.vfscacho/
+.vfsmeta/
+.vcode/
